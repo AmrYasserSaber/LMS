@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.CheckBox?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TableView?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.BorderPane?>
+<?import javafx.scene.layout.GridPane?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.VBox?>
+
+<BorderPane xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1"
+            fx:controller="com.library.ui.controllers.UserController" styleClass="screen">
+    <top>
+        <HBox spacing="10" styleClass="top-bar">
+            <padding>
+                <Insets top="12" right="12" bottom="12" left="12"/>
+            </padding>
+            <Button text="Home" onAction="#goHome"/>
+            <Label text="Users" styleClass="header"/>
+        </HBox>
+    </top>
+    <center>
+        <TableView fx:id="usersTable" BorderPane.alignment="CENTER" />
+    </center>
+    <right>
+        <VBox spacing="10" prefWidth="340" styleClass="side-panel">
+            <padding>
+                <Insets top="12" right="12" bottom="12" left="12"/>
+            </padding>
+            <Label text="Add User" styleClass="header2"/>
+            <GridPane hgap="8" vgap="8">
+                <padding><Insets top="0" right="0" bottom="0" left="0"/></padding>
+                <Label text="Name" GridPane.rowIndex="0" GridPane.columnIndex="0"/>
+                <TextField fx:id="nameField" GridPane.rowIndex="0" GridPane.columnIndex="1"/>
+
+                <Label text="Premium" GridPane.rowIndex="1" GridPane.columnIndex="0"/>
+                <CheckBox fx:id="premiumCheck" GridPane.rowIndex="1" GridPane.columnIndex="1"/>
+            </GridPane>
+            <Button text="Add" onAction="#addUser"/>
+            <Label fx:id="statusLabel" wrapText="true" styleClass="status"/>
+        </VBox>
+    </right>
+</BorderPane>

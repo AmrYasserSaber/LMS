@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.ComboBox?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TableView?>
+<?import javafx.scene.control.TextArea?>
+<?import javafx.scene.layout.BorderPane?>
+<?import javafx.scene.layout.GridPane?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.VBox?>
+
+<BorderPane xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1"
+            fx:controller="com.library.ui.controllers.BorrowController"
+            styleClass="page">
+    <top>
+        <HBox spacing="12" styleClass="page-toolbar">
+            <padding><Insets top="0" right="0" bottom="10" left="0"/></padding>
+            <Label text="Borrow / Return" styleClass="page-title"/>
+            <HBox HBox.hgrow="ALWAYS"/>
+            <Button text="Refresh" onAction="#refreshAction" styleClass="secondary"/>
+        </HBox>
+    </top>
+
+    <center>
+        <TableView fx:id="recordsTable" />
+    </center>
+
+    <right>
+        <VBox spacing="12" prefWidth="420" styleClass="panel">
+            <padding><Insets top="0" right="0" bottom="0" left="14"/></padding>
+
+            <VBox spacing="10" styleClass="card">
+                <padding><Insets top="14" right="14" bottom="14" left="14"/></padding>
+                <Label text="Borrow" styleClass="card-title"/>
+                <GridPane hgap="10" vgap="10">
+                    <Label text="User" GridPane.rowIndex="0" GridPane.columnIndex="0" styleClass="form-label"/>
+                    <ComboBox fx:id="userCombo" GridPane.rowIndex="0" GridPane.columnIndex="1"/>
+                    <Label text="Book" GridPane.rowIndex="1" GridPane.columnIndex="0" styleClass="form-label"/>
+                    <ComboBox fx:id="bookCombo" GridPane.rowIndex="1" GridPane.columnIndex="1"/>
+                </GridPane>
+                <HBox spacing="10">
+                    <Button text="Borrow" onAction="#borrow" styleClass="primary"/>
+                    <Button text="Return Selected" onAction="#returnSelected" styleClass="secondary"/>
+                </HBox>
+                <Label fx:id="statusLabel" wrapText="true" styleClass="status"/>
+            </VBox>
+
+            <VBox spacing="10" styleClass="card">
+                <padding><Insets top="14" right="14" bottom="14" left="14"/></padding>
+                <Label text="EBook Content (Proxy demo)" styleClass="card-title"/>
+                <Button text="Access Selected EBook" onAction="#accessEbook" styleClass="secondary"/>
+                <TextArea fx:id="ebookContentArea" prefRowCount="10" wrapText="true" editable="false"/>
+            </VBox>
+        </VBox>
+    </right>
+</BorderPane>
+

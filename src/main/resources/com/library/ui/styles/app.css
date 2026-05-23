@@ -1,0 +1,189 @@
+.root {
+    -fx-font-family: "System";
+    -fx-font-size: 16px;
+    -fx-base: #f6f7fb;
+}
+
+.label {
+    -fx-text-fill: #111827;
+}
+
+.muted {
+    -fx-text-fill: #64748b;
+}
+
+/* =======================
+   App Shell
+   ======================= */
+.app-shell {
+    -fx-background-color: #f6f7fb;
+}
+
+.sidebar {
+    -fx-background-color: #0b1220;
+}
+
+.brand {
+    -fx-font-size: 22px;
+    -fx-font-weight: 800;
+    -fx-text-fill: white;
+}
+
+.brand-sub {
+    -fx-text-fill: rgba(255, 255, 255, 0.75);
+}
+
+.nav-btn {
+    -fx-background-color: rgba(255, 255, 255, 0.06);
+    -fx-text-fill: white;
+    -fx-background-radius: 12;
+    -fx-padding: 10 12 10 12;
+    -fx-alignment: CENTER_LEFT;
+}
+
+.nav-btn:hover {
+    -fx-background-color: rgba(255, 255, 255, 0.10);
+}
+
+.topbar {
+    -fx-background-color: white;
+    -fx-border-color: rgba(15, 23, 42, 0.08);
+    -fx-border-width: 0 0 1 0;
+}
+
+.topbar-title {
+    -fx-font-size: 18px;
+    -fx-font-weight: 700;
+    -fx-text-fill: #0f172a;
+}
+
+.content-host {
+    -fx-background-color: transparent;
+}
+
+/* =======================
+   Pages
+   ======================= */
+.page-title {
+    -fx-font-size: 26px;
+    -fx-font-weight: 800;
+    -fx-text-fill: #0f172a;
+}
+
+.page-toolbar {
+    -fx-alignment: CENTER_LEFT;
+}
+
+.panel {
+    -fx-background-color: transparent;
+}
+
+/* =======================
+   Cards / Forms
+   ======================= */
+.card {
+    -fx-background-color: white;
+    -fx-background-radius: 12;
+    -fx-border-radius: 12;
+    -fx-border-color: rgba(15, 23, 42, 0.08);
+    -fx-effect: dropshadow(gaussian, rgba(15, 23, 42, 0.08), 18, 0.2, 0, 6);
+}
+
+.card-title {
+    -fx-font-size: 16px;
+    -fx-font-weight: 800;
+    -fx-text-fill: #0f172a;
+}
+
+.card-metric {
+    -fx-font-size: 28px;
+    -fx-font-weight: 800;
+    -fx-text-fill: #2563eb;
+}
+
+.form-label {
+    -fx-text-fill: #0f172a;
+    -fx-font-weight: 700;
+}
+
+.status {
+    -fx-text-fill: #334155;
+}
+
+.text-field, .text-area, .combo-box-base, .spinner {
+    -fx-background-color: #ffffff;
+    -fx-background-radius: 10;
+    -fx-border-radius: 10;
+    -fx-border-color: rgba(15, 23, 42, 0.18);
+    -fx-text-fill: #0f172a;
+    -fx-prompt-text-fill: #64748b;
+}
+
+.text-area .content {
+    -fx-background-color: transparent;
+}
+
+/* =======================
+   Tables
+   ======================= */
+.table-view {
+    -fx-background-color: transparent;
+    -fx-background-insets: 0;
+    -fx-padding: 0;
+}
+
+.table-view .column-header-background {
+    -fx-background-color: #eef2ff;
+}
+
+.table-view .column-header, .table-view .filler {
+    -fx-background-color: transparent;
+    -fx-border-color: rgba(15, 23, 42, 0.08);
+    -fx-border-width: 0 0 1 0;
+}
+
+.table-row-cell {
+    -fx-background-color: white;
+    -fx-border-color: rgba(15, 23, 42, 0.06);
+    -fx-border-width: 0 0 1 0;
+}
+
+.table-row-cell:odd {
+    -fx-background-color: #fbfcff;
+}
+
+.table-row-cell:selected {
+    -fx-background-color: #dbeafe;
+}
+
+/* =======================
+   Buttons
+   ======================= */
+.button, .toggle-button {
+    -fx-background-radius: 10;
+    -fx-font-weight: 700;
+    -fx-padding: 9 12 9 12;
+}
+
+.button.primary {
+    -fx-background-color: #2563eb;
+    -fx-text-fill: white;
+}
+
+.button.primary:hover {
+    -fx-background-color: #1d4ed8;
+}
+
+.button.primary:pressed {
+    -fx-background-color: #1e40af;
+}
+
+.button.secondary {
+    -fx-background-color: rgba(15, 23, 42, 0.06);
+    -fx-text-fill: #0f172a;
+}
+
+.button.secondary:hover {
+    -fx-background-color: rgba(15, 23, 42, 0.10);
+}
+
